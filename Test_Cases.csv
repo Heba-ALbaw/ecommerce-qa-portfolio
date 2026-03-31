@@ -1,0 +1,41 @@
+TC_ID,Module,Title,Preconditions,Steps,Test_Data,Expected_Result,Priority,Type,Automation_Status
+TC-001,Login,Login with valid credentials,User is on login page,Enter valid username and password; click Login,standard_user / secret_sauce,User lands on Products page,High,Positive,Automated
+TC-002,Login,Login with invalid credentials,User is on login page,Enter invalid username and invalid password; click Login,invalid_user / invalid_password,Error message is displayed,High,Negative,Automated
+TC-003,Login,Login with locked user,User is on login page,Enter locked user credentials; click Login,locked_out_user / secret_sauce,Locked out error is displayed,High,Negative,Automated
+TC-004,Login,Login with empty username,User is on login page,Leave username empty; enter password; click Login,'' / secret_sauce,Username required validation is displayed,High,Negative,Planned
+TC-005,Login,Login with empty password,User is on login page,Enter username; leave password empty; click Login,standard_user / '',Password required validation is displayed,High,Negative,Planned
+TC-006,Products,Products page loads after login,User logged in,Observe products page,N/A,Products page title and inventory are displayed,High,Positive,Automated
+TC-007,Products,Verify all products are visible,User logged in,Count visible inventory items,N/A,All expected products are listed,Medium,Positive,Manual
+TC-008,Products,Sort products by name A-Z,User logged in,Select sort A-Z,A-Z,Products sorted alphabetically ascending,Medium,Positive,Automated
+TC-009,Products,Sort products by price Low-High,User logged in,Select sort Low-High,Low-High,Products sorted by ascending price,Medium,Positive,Planned
+TC-010,Products,Add backpack to cart,User logged in,Click Add to cart on backpack,Sauce Labs Backpack,Cart badge updates to 1,High,Positive,Automated
+TC-011,Products,Remove backpack from products page,User logged in with backpack in cart,Click Remove,Sauce Labs Backpack,Product is removed and button returns to Add to cart,High,Positive,Automated
+TC-012,Products,Open cart from products page,User logged in,Click cart icon,N/A,Cart page opens,High,Positive,Automated
+TC-013,Cart,Validate cart page title,User is on cart page,Observe title,N/A,Title shows Your Cart,Medium,Positive,Automated
+TC-014,Cart,Validate added item appears in cart,Item added to cart,Open cart,Sauce Labs Backpack,Selected item appears in cart,High,Positive,Automated
+TC-015,Cart,Validate cart item count,Item added to cart,Open cart and count items,1 item,Cart shows correct number of items,High,Positive,Automated
+TC-016,Cart,Checkout button visible,User on cart page,Observe checkout button,N/A,Checkout button is visible and clickable,Medium,Positive,Manual
+TC-017,Checkout,Navigate to checkout information page,User on cart page,Click Checkout,N/A,Checkout information page is displayed,High,Positive,Automated
+TC-018,Checkout,Submit checkout with all fields empty,User on checkout info page,Click Continue without data,Blank fields,Validation error is displayed,High,Negative,Automated
+TC-019,Checkout,Submit checkout without first name,User on checkout info page,Leave first name blank and submit,'' / AlBaw / 11118,First name required validation displayed,High,Negative,Planned
+TC-020,Checkout,Submit checkout without last name,User on checkout info page,Leave last name blank and submit,Heba / '' / 11118,Last name required validation displayed,High,Negative,Planned
+TC-021,Checkout,Submit checkout without postal code,User on checkout info page,Leave postal code blank and submit,Heba / AlBaw / '',Postal code required validation displayed,High,Negative,Planned
+TC-022,Checkout,Submit valid checkout data,User on checkout info page,Fill all fields and click Continue,Heba / AlBaw / 11118,User navigates to Checkout Overview,High,Positive,Automated
+TC-023,Checkout Overview,Validate overview page title,User on overview page,Observe title,N/A,Title shows Checkout: Overview,Medium,Positive,Automated
+TC-024,Checkout Overview,Validate finish button,User on overview page,Observe finish button,N/A,Finish button is visible and clickable,Medium,Positive,Manual
+TC-025,Checkout Complete,Complete order successfully,User on overview page,Click Finish,N/A,Order completion page is displayed,High,Positive,Automated
+TC-026,Checkout Complete,Validate success header,User completed order,Observe success message,N/A,Thank you message is displayed,High,Positive,Automated
+TC-027,Menu,Open burger menu,User on products page,Click menu icon,N/A,Side menu opens,Medium,Positive,Manual
+TC-028,Menu,Logout successfully,User logged in,Open menu and click Logout,N/A,User returns to login page,High,Positive,Automated
+TC-029,UI,Verify login button is visible,User on login page,Observe login button,N/A,Login button visible and enabled,Low,Positive,Manual
+TC-030,UI,Verify error message style and readability,Trigger an error,Observe error message,N/A,Message is readable and aligned correctly,Low,Negative,Manual
+TC-031,Flow,Full smoke flow from login to order completion,App available,Complete E2E flow,standard_user / checkout data,Flow completes without blockers,High,Positive,Automated
+TC-032,Flow,Verify app stability across repeated login/logouts,App available,Perform multiple login/logout cycles,3 cycles,No crash or broken UI state,Medium,Regression,Planned
+TC-033,Products,Verify all Add to cart buttons respond,User logged in,Click Add to cart on multiple products,Multiple products,Cart state updates for each product,Medium,Positive,Manual
+TC-034,Cart,Verify cart persists during session,Item in cart,Navigate away and return to cart,1 item,Item still appears in cart,Medium,Regression,Manual
+TC-035,Checkout,Verify user cannot continue without cart items,User has no items,Access checkout directly,No items,System prevents invalid checkout,Medium,Negative,Planned
+TC-036,Products,Verify product prices are displayed,User logged in,Observe products,N/A,Each product shows a price,Low,Positive,Manual
+TC-037,Products,Verify product names are displayed,User logged in,Observe products,N/A,Each product shows a name,Low,Positive,Manual
+TC-038,Cart,Verify cart page opens from badge/icon,User logged in,Click cart icon,N/A,User lands on cart page,High,Positive,Automated
+TC-039,Checkout,Verify first name field accepts valid input,User on checkout page,Enter alphabetic input,Heba,Input accepted successfully,Low,Positive,Manual
+TC-040,Checkout,Verify postal code field accepts valid input,User on checkout page,Enter postal code,11118,Input accepted successfully,Low,Positive,Manual

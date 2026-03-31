@@ -1,0 +1,12 @@
+Requirement_ID,Requirement,Mapped_Test_Cases,Priority,Automation_Status
+REQ-001,User can log in with valid credentials,"TC-001, TC-006",High,Covered
+REQ-002,User cannot log in with invalid credentials,"TC-002, TC-004, TC-005",High,Partially Covered
+REQ-003,Locked-out user receives correct validation,TC-003,High,Covered
+REQ-004,User can sort products,"TC-008, TC-009",Medium,Partially Covered
+REQ-005,User can add products to cart,"TC-010, TC-033",High,Partially Covered
+REQ-006,User can remove products from cart,TC-011,High,Covered
+REQ-007,User can access cart and view items,"TC-012, TC-014, TC-015, TC-038",High,Covered
+REQ-008,User can initiate checkout,TC-017,High,Covered
+REQ-009,Checkout validates mandatory fields,"TC-018, TC-019, TC-020, TC-021",High,Partially Covered
+REQ-010,User can complete order successfully,"TC-022, TC-023, TC-025, TC-026, TC-031",High,Covered
+REQ-011,User can log out successfully,TC-028,High,Covered
